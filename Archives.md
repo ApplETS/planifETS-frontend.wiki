@@ -1,4 +1,4 @@
-# Cheminot code moyenne d'un cours
+## Cheminot code moyenne d'un cours
 
 <img alt="image" src="https://github.com/user-attachments/assets/603ac7a3-b8b7-42cc-b305-af8538ddaf5b" />
 
